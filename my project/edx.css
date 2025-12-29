@@ -1,0 +1,61 @@
+/* Main dark background bar */
+.middle-rectangle {
+    background-color: #0F2927; /* Sets the dark green background color */
+    padding: 30px;             /* Adds space inside the box so text doesn’t touch the edges */
+    border-radius: 10px;       /* Rounds the corners of the rectangle */
+    display: flex;             /* Enables flexbox layout for arranging items horizontally */
+    justify-content: space-between; /* Pushes text to the left and button to the right */
+     align-items: center;       /*Vertically centers the items inside the bar */
+    width: 100%;                /* Makes the bar take 90% of the page width */
+    margin: 40px auto;         /* Adds top/bottom space + centers the bar horizontally */
+    color: white;              /* Makes all inside text white by default */
+}
+
+/* Container for the icon + heading + description */
+.rectangle-element-wrapper {
+    max-width: 70%; /* Prevents text from stretching too wide and hitting the button */
+}
+
+/* Group icon + heading horizontally */
+.img-text {
+    display: flex;   /* Places the icon and heading side-by-side */
+    align-items: center; /* Vertically aligns the icon with the heading */
+    gap: 10px;        /* Adds space between icon and heading */
+}
+
+/* Icon container */
+.rect-image img {
+    width: 24px;  /* Sets the icon width */
+    height: 24px; /* Sets the icon height */
+}
+
+/* Heading text */
+.upper-text {
+    margin: 0;           /* Removes default margin around the heading */
+    font-size: 22px;     /* Sets heading size */
+    font-weight: bold;   /* Makes heading bold */
+}
+
+/* Description / small paragraph */
+.lower-text {
+    margin-top: 10px;    /* Adds space above the description text */
+    font-size: 15px;     /* Controls the font size */
+    line-height: 1.4;    /* Adds spacing between lines for better readability */
+}
+
+/* "Get started" button */
+.start-btn {
+    background-color: #D6450F; /* Orange button color */
+    color: white;              /* White text */
+    border: none;              /* Removes default button border */
+    padding: 12px 24px;        /* Button internal spacing */
+    border-radius: 25px;       /* Makes button rounded like a pill */
+    font-size: 15px;           /* Button text size */
+    cursor: pointer;           /* Shows hand cursor when hovering */
+    font-weight: bold;         /* Makes button text bold */
+}
+
+/* Button hover effect */
+.start-btn:hover {
+    opacity: 0.9; /* Makes button slightly darker when hovered */
+}

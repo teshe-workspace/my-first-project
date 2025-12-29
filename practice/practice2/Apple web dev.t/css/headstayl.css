@@ -1,0 +1,111 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: aqua;
+}
+header{
+    background-color: black;
+    padding: 10px;
+    font-weight: 200;
+    font-size: 0.75em;
+}
+.container{
+width: 980px;
+margin:0 auto;
+padding:0 10px;
+}
+header ul{
+    display: flex;
+    justify-content: space-between;
+}
+header a{
+    color: #fff;
+    text-decoration: none;
+}
+header ul li img {
+    width: 16px;
+}
+/* .container .links-warper ul li:hover{
+    opacity: 1;
+} */
+
+/* footer stayling */
+.footer-warper{
+    background-color: #f5f5f7;
+    color:1d1d1f ;
+    font-size: .65em;
+}
+.upper-text-container{
+    border-bottom: 1px solid #d2d2d7; /*the result of this line is dash */
+    color: #86868b;
+    padding: 17px 0 20px;
+}
+.upper-text-container a{
+    text-decoration: none;
+    color: #515154;
+}
+.upper-text-container a:hover{
+    text-decoration: underline;
+    color: red;
+}
+.footer-link-warper{
+    display: flex;
+    -webkit-box-pack: justify;
+    justify-content: space-between;
+    padding-top: 20px;
+}
+.footer-warper ul{
+    list-style: none;
+    padding-bottom: 20px;
+}
+.footer-warper ul li{
+    padding: 5px 0;
+    font-size: 0.9em;
+}
+.footer-link-warper{
+    color: #515154;
+    text-decoration: none;
+}
+.footer-link-warper a:hover{
+    text-decoration: underline;
+}
+.footer-link-warper h3{
+    font-size: 12px;
+    font-weight: 600;
+}
+.country-name{
+    display: inline-block;
+    vertical-align: top;
+}
+.my-apple{
+    border-bottom: 1px solid #d2d2d7;
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+}
+.copyright-warper{
+    display: flex;
+    -webkit-box-pack: justify;
+    justify-content: space-between;
+    padding: 10px 0 20;
+}
+.footer-link-term ul li {
+display: inline-block;
+padding: 0 5px;
+border-right: 1px solid #ccc;
+}
+.footer-link-term ul li:last-child{
+    border-right: 0px;
+}
+.footer-link-term ul li a{
+text-decoration: none;
+color: #515154;
+}
+.footer-link-term ul li a:hover{
+    text-decoration: underline;
+}
+.flag-warper{
+    display: inline-block;
+    vertical-align: middle;
+}

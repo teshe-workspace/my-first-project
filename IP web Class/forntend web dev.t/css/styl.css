@@ -1,0 +1,42 @@
+h1{
+            color: white !important;
+background-color: 
+rgba(21, 145, 145, 0.911); 
+text-transform: uppercase;
+color: black;
+padding-bottom: 20px;
+padding-top: 20px;
+text-align: center;
+}
+p{
+    color: rgb(78, 19, 216);
+    font-family: 'Times New Roman', Times, serif;
+    text-align: justify;
+    line-height: 24px;
+}
+.second-p{
+    color: rgb(240, 14, 14);
+    font-family: 'Times New Roman', Times, serif;
+    text-align: justify;
+    line-height: 24px;
+    background-color: aqua;
+}
+#third-p{
+color: black;
+
+}
+#third-p:hover{
+    background-color: rgb(241, 22, 22);
+}
+h1, p, .second-p, #third-p{
+    border: 2px chocolate dashed
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+p span{
+    color: blueviolet;
+    background-color: rgb(8, 8, 8);
+}
+    

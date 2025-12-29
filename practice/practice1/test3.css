@@ -1,0 +1,116 @@
+/* CSS FOR HEADER */
+/* Save this as style.css */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* MAIN HEADER */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background: white;
+    border-bottom: 1px solid #ddd;
+}
+
+/* LOGO SECTION */
+.logo img {
+    height: 35px;
+}
+
+/* CENTER SECTION: Learn + Search */
+.center-section {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+/* LEARN DROPDOWN BUTTON */
+.learn-btn {
+    background: #003f3f;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+/* DROPDOWN CONTAINER */
+.learn-dropdown {
+    position: relative;
+}
+
+/* DROPDOWN MENU (HIDDEN BY DEFAULT) */
+.menu {
+    position: absolute;
+    top: 45px;
+    left: 0;
+    background: white;
+    display: none;
+    padding: 20px;
+    border: 1px solid #ddd;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    width: 800px;
+    display: flex;
+    gap: 50px;
+    z-index: 10;
+}
+
+/* SHOW MENU ON HOVER */
+.learn-dropdown :hover.menu {
+    display: flex;
+}
+
+/* MENU COLUMN */
+.menu-column {
+    display: flex;
+    flex-direction: column;
+}
+
+.menu-column h4 {
+    margin-bottom: 10px;
+    color: #003f3f;
+}
+
+.menu-column a {
+    text-decoration: none;
+    color: black;
+    margin: 3px 0;
+}
+
+.menu-column a:hover {
+    text-decoration: underline;
+}
+
+/* SEARCH BOX */
+.search-box input {
+    width: 300px;
+    padding: 8px 10px;
+    border-radius: 20px;
+    border: 1px solid #aaa;
+}
+
+/* RIGHT SECTION */
+.right-section {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.right-section a {
+    text-decoration: none;
+    color: black;
+}
+
+/* REGISTER BUTTON */
+.register-btn {
+    background: #ff5a1f;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 20px;
+    color: white;
+    cursor: pointer;
+}

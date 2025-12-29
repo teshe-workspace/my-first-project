@@ -1,0 +1,31 @@
+/* * {
+  display: none;  
+} this means can't disply all thing on the browser
+*/
+body{
+background-color:rgb(51, 181, 221);
+
+} 
+
+.bluebg{ 
+
+    background-color: blue;
+    
+}
+/* when you call in class--> */
+#banner{
+    background-color: orange;
+    
+} /* when you all in id */
+#banner:hover{
+    background-color: red;
+} /*hover meanes change baground color when curser on the text*/
+p{
+    background-color: red;
+} /* to change paragraph color */
+/*{
+    background-color: white;
+}  /*background color*/
+#banner .abebe{
+background-color: yellow;
+} /* decendent selection */

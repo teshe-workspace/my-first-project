@@ -1,0 +1,307 @@
+/* --- GENERAL SETTINGS --- */
+        /* Using a system font stack that looks similar to the original site */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
+            background-color: #f5f5f5; /* Light gray background for body to show header contrast */
+        }
+
+        /* --- HEADER CONTAINER --- */
+        /* The main white bar at the top */
+        .site-header {
+            background-color: #ffffff;
+            height: 75px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+
+        /* Use Flexbox to align items in a row (Left, Center, Right) */
+        .header-content {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            max-width: 1400px;
+            margin: 0 auto; /* Centers the content */
+            height: 100%;
+        }
+
+        /* --- LEFT SECTION: LOGO & LEARN BUTTON --- */
+        .left-section {
+            display: flex;
+            align-items: center;
+            gap: 20px; /* Space between logo and learn button */
+        }
+
+        /* The edX Logo Image */
+        .left-section img {
+            height: 30px; /* Adjust height to match header */
+            width: auto;
+            cursor: pointer;
+        }
+
+        /* Container for the Learn Button + Dropdown */
+        /* We need this wrapper so when we hover anywhere in this area, the menu stays open */
+        .learn-dropdown-wrapper {
+            position: relative;
+        }
+
+        /* The black "Learn" button */
+        .learn-btn {
+            background-color: #0d1624; /* Dark blue/black color */
+            color: white;
+            padding: 10px 20px;
+            font-size: 16px;
+            font-weight: bold;
+            border-radius: 94px;
+            cursor: pointer;
+        }
+
+        .learn-btn:hover {
+            background-color: #ffffff;
+            color: #28303d; /* Slightly lighter on hover */
+        }
+
+        /* The arrow icon next to Learn text */
+        .arrow-down {
+            font-size: 12px;
+        }
+
+        /* --- CENTER SECTION: SEARCH BAR --- */
+        .search-container {
+            flex-grow: 1; /* Allows search bar to fill available space */
+            max-width: 600px; /* Maximum width of search bar */
+            margin: 0 20px; /* Spacing from left and right sections */
+            position: relative;
+        }
+
+        /* The input field styling */
+        .search-input {
+            width: 100%;
+            padding: 12px 40px 12px 15px; /* Padding for text and icon */
+            border-radius: 4px;
+            border: 1px solid #000; /* Black border like the image */
+            font-size: 16px;
+            box-sizing: border-box; /* Ensures padding doesn't increase width */
+        }
+
+        .search-input:focus {
+            outline: 3px solid #28303d; /* Blue outline when clicking */
+            border-color: transparent;
+        }
+
+        /* Search icon (Magnifying glass) */
+        .search-icon {
+            position: absolute;
+            right: 15px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #333;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        /* --- RIGHT SECTION: LINKS & BUTTONS --- */
+        .right-section {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        /* Standard text links */
+        .nav-link {
+            text-decoration: none;
+            color: #333;
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        .nav-link:hover {
+            padding: 10px 20px;
+            border-radius: 94px;
+            background-color: lightgray;
+            color: #454545; /* Blue on hover */
+        }
+
+        /* The "Register for free" button */
+        .register-btn {
+            background-color: #d23f00; /* Distinctive orange/red color */
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            font-weight: bold;
+            border-radius: 94px; /* Square corners in original image (or slightly rounded) */
+            font-size: 14px;
+            transition: background-color 0.2s;
+        }
+
+        .register-btn:hover {
+            background-color: #fff; /* Darker orange on hover */
+            color: #d64000;
+            outline: 2px solid #d64000;
+        }
+
+        /* --- MEGA MENU (THE DROPDOWN) --- */
+        /* This is the large menu that appears on hover */
+        .mega-menu {
+            display: none; /* Hidden by default */
+            position: absolute;
+            background-color: white;
+            border-top: 1px solid #e0e0e0;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            padding: 40px 90px;
+            z-index: 1000; /* Ensure it sits on top of other content */
+        }
+
+        /* THE HOVER EFFECT: Show menu when hovering the wrapper */
+        .learn-dropdown-wrapper:hover .mega-menu {
+            display: block; /* Show the menu */
+        }
+        
+        /* Grid layout for the columns inside the menu */
+        .menu-content {
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr); /* 4 Columns */
+            gap: 100px;
+            padding: 0 100px;
+        }
+
+        /* Titles within the dropdown columns */
+        .menu-column h3 {
+            font-size: 18px;
+            color: #0d1624;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+
+        /* List styling */
+        .menu-column ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .menu-column li {
+            margin-bottom: 12px;
+        }
+
+        .menu-column a {
+            text-decoration: none;
+            color: #333;
+            font-size: 14px;
+            transition: color 0.2s;
+        }
+
+        .menu-column a:hover {
+            text-decoration: underline;
+            color: #00262b;
+        }
+
+        /* Styling for the "View all" links at the bottom of lists */
+        .view-all {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+            text-decoration: underline !important;
+        }
+
+        .popular-label {
+            font-weight: bold;
+            margin-top: 20px;
+            margin-bottom: 10px;
+            display: block;
+            font-size: 14px;
+        }
+
+
+        /* --- RESPONSIVE NOTE --- */
+        /* Basic responsiveness to prevent breaking on small screens */
+        /* @media (max-width: 1100px) {
+            .nav-link.hide-mobile {
+                display: none;
+            }
+            .search-container {
+                max-width: 300px;
+            } */
+            .footer .upper-footer{
+                background-color: #fff;
+            }
+            .upper-footer-container{
+                display: flex;
+                gap: 300px;
+                padding: 50px 50px 100px 50px;
+                color: #28303d;
+            }
+            .upper-footer-container h4{
+                font-family: Inter, Helvetica Neue, Arial, sans-serif;
+                font-size: 24px;
+                font-weight: 700;
+                font-style: normal;
+            }
+            .upper-footer-container ul{
+                list-style-type: none;
+            }
+            .upper-footer-container ul li{
+                padding: 10px;
+                font-family: Inter, Inter Fallback;
+            }
+            .upper-footer-container ul li a{
+                font-family: Inter, Inter Fallback;
+                font-style: normal;
+                font-size: 18px;
+                font-weight: 400;
+                font-variation-settings: normal;
+                color: #00262b;
+                margin-bottom: 16px;
+                text-decoration: none;
+            }
+            .upper-footer-container ul li a:hover{
+                text-decoration: underline;
+            }
+            .befor-middle{
+                background-color: hsl(186.98 100% 8.43%);
+            }
+            .social-media-logo{
+                display: flex;
+                justify-content: space-between;
+            }
+            .edx-logo{
+                width: 130px;
+                overflow: hidden;
+                padding: 70px 50px;
+            }
+            .middle-footer{
+                background-color: hsl(186.98 100% 8.43%);
+            }
+            .middle-footer-content{
+                display: flex;
+                
+            }
+            .middle-footer-content ul{
+                list-style-type: none;
+            }
+            .middle-footer-content ul li{
+                padding: 10px;
+                font-family: "Roboto Mono", SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+            }
+            .middle-footer-content ul li a{
+                font-size: 18px;
+                font-weight: 400;
+                font-family: "Roboto Mono", SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+                text-align: left;
+                padding-bottom: 24px;
+                text-decoration: none;
+                color: #ffffff;
+            }
+            .middle-footer-content ul li a:hover{
+                text-decoration: underline;
+            }
+            .third-footer{
+                background-color: #00262b;
+            }
+            .third-footer br{
+                height: 1px;
+            }
+            .third-footer-content{
+                display: flex;
+            }

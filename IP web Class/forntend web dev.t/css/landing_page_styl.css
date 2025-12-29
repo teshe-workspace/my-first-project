@@ -1,0 +1,16 @@
+.container{
+    width: 90%;
+    background-color: aqua;
+    margin: auto;
+    border: 1px #fff8 solid;
+    border-radius: 2px;
+}
+.header{
+    text-align: center;
+    text-transform: capitalize;
+}
+.navbar{
+    text-align: center;
+    text-transform: capitalize;
+    font-size: 32px;
+}

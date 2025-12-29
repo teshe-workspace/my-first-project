@@ -1,0 +1,71 @@
+img{ 
+    max-width:100%; 
+} 
+*{
+     margin: 0;
+      padding: 0;
+     } 
+     .bluebg{ 
+        padding-top: 28px;
+        padding-bottom: 24px; 
+        color: white; 
+        text-align: center; 
+    } 
+        #banner{ 
+            display: block; 
+        } 
+        #banner img { 
+            width: 100%; 
+        } 
+        #banner
+        { 
+            margin-bottom: 86px; 
+        }/* .puppies-section{ display: flex; } */ 
+        .puppy-2 img { width: 100%;} 
+        .fixed-container{ 
+            width: 960px; 
+             
+            margin-left: auto; 
+            margin-right: auto; 
+        } 
+        .More-puppies-warpper{ 
+            display: flex; 
+        } 
+        /* .puppy-1 { display:inline-block; } .puppymissing { display: inline-block; } .puppy-2 { display: inline-block; } to put side by side but other option are here */ /*to put orderly a one container objects*/ /* .puppy-1{ position:absolute ; top: 510px; left: 380px; } to put an image in a absolute postion */ /* #banner{ position:fixed; width: 100%; height:auto; } the image is not move.position is fixed*/ 
+        .bluebg{ 
+            background-color: rgb(0, 140, 255); 
+        } 
+        .puppymissing { 
+        background-color: #f04d65; 
+            flex: 1;
+            font-size: 60px;
+            padding: 50;
+            text-align: center;
+            margin: 0 1%;
+            border: 5px solid violet;
+            background-image: url(images/puppy-3.jpg);
+        } /* why not this site is full in to right corner? what should i do */
+        .last-puppies{
+            margin-top: 68px;
+            }
+        .fixed-container h1{
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 40px;
+        }
+        .fixed-container{
+            background-color: #f04d65;
+        }
+        .vertical-1{
+            margin-right: 30px;
+        }
+        vertical-2{
+            margin-left: 300px;
+        }
+        footer{ 
+            margin-top: 75px; 
+            padding-top: 100px; 
+            padding-bottom: 125px; 
+            color: white; 
+            text-align: center; 
+        }

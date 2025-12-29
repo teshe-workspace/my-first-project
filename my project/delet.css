@@ -1,0 +1,57 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box; /* Good practice to add this */
+}
+
+.navbar {
+    background-color: #fff;
+    /* Added a shadow so you can see the white navbar against a white page */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); 
+    height: 90px;
+}
+
+/* FIX 1: Target the UL for Flexbox */
+.header-content .left-phase ul {
+    display: flex;         /* Makes items horizontal */
+    list-style: none;      /* Removes the bullet points */
+       /* Vertically centers the items */
+    gap: 30px;             /* Adds space between the menu items */
+    padding-top: 30px;
+}
+
+/* FIX 2: Target the Link (a) for text decoration */
+.header-content .left-phase ul li a {
+    text-decoration: none; /* Removes the underline from links */
+    color: black;          /* Sets link color (default is blue/purple) */
+    font-family: sans-serif;
+    font-weight: 600;
+    font-style: italic;
+
+    
+}
+
+/* Optional: Style the Logo separately if needed */
+.header-content .left-phase ul li span {
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin-right: 20px;
+    
+}
+.header-content .left-phase ul li span{
+    padding: 20px ;
+}
+.header-content .left-phase ul li button{
+    padding: 15px;
+    border-radius: 10px;
+    margin-left:400px ;
+    background-color: black;
+    color: #fff;
+    cursor: pointer;
+    
+}
+.header-content .left-phase ul li button:hover{
+    background-color: #fff;
+    color: #000;
+    box-shadow: 0 2px 9px rgba(0,0,0,0.1); 
+}
